@@ -1,5 +1,0 @@
-# Copyright (c) 2026 The ZMK Contributors
-# SPDX-License-Identifier: MIT
-
-config SHIELD_PABILE12
-	def_bool $(shields_list_contains,pabile12)
